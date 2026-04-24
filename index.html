@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Snake</h1>
+
+    <div class="scoreboard">
+      <div class="score-box">
+        <span class="label">Puntaje</span>
+        <span id="score">0</span>
+      </div>
+      <div class="score-box">
+        <span class="label">Mejor</span>
+        <span id="best">0</span>
+      </div>
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas id="game-canvas" width="400" height="400"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="overlay-content">
+          <div class="overlay-title" id="overlay-title">Snake</div>
+          <div class="overlay-sub" id="overlay-sub">Usa las flechas del teclado para mover la serpiente</div>
+          <button id="start-btn">Jugar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls-hint">↑ ↓ ← → &nbsp;|&nbsp; Pausa: <kbd>P</kbd></div>
+
+    <!-- controles táctiles para móvil -->
+    <div class="touch-controls">
+      <button class="touch-btn" data-dir="UP">▲</button>
+      <div class="touch-row">
+        <button class="touch-btn" data-dir="LEFT">◀</button>
+        <button class="touch-btn" data-dir="DOWN">▼</button>
+        <button class="touch-btn" data-dir="RIGHT">▶</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
